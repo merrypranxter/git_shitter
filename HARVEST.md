@@ -59,3 +59,4 @@
 - **SINGLE** [Volume 057 — Reaction-Diffusion Cut-Paper Morphology](harvest/volume-057-single-reaction-diffusion-dingbat/PROMPTS.md) — reaction_diffusion · 2026-11-27
 - **HYBRID** [Volume 058 — Morphological Fashion Inventions: Crossbreed Mechanism-Level Recombination](harvest/volume-058-hybrid-cultural-motifs-fashion-psychedelic-pop-style-image_art/PROMPTS.md) — cultural-motifs × fashion × psychedelic_pop_style · 2026-11-28
 - **SINGLE** [Volume 059 — Daddy Dingy's Aperiodic Wonders](harvest/volume-059-single-quasicrystals-dingbat/PROMPTS.md) — quasicrystals · 2026-11-29
+- **HYBRID** [Volume 060 — Browser-Native Animated Typography Generators](harvest/volume-060-hybrid-daddydingy-mathgasm-early-internet-aesthetic-feature/PROMPTS.md) — daddydingy × Mathgasm × early_internet_aesthetic · 2026-11-30
