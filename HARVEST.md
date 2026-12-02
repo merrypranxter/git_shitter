@@ -61,3 +61,4 @@
 - **SINGLE** [Volume 059 — Daddy Dingy's Aperiodic Wonders](harvest/volume-059-single-quasicrystals-dingbat/PROMPTS.md) — quasicrystals · 2026-11-29
 - **HYBRID** [Volume 060 — Browser-Native Animated Typography Generators](harvest/volume-060-hybrid-daddydingy-mathgasm-early-internet-aesthetic-feature/PROMPTS.md) — daddydingy × Mathgasm × early_internet_aesthetic · 2026-11-30
 - **SINGLE** [Volume 061 — Slime Mold Growth Path Glyphs](harvest/volume-061-single-slime-molds-dingbat/PROMPTS.md) — slime_molds · 2026-12-01
+- **HYBRID** [Volume 062 — Export-Friendly Retrofuture Animated Machine Ornaments](harvest/volume-062-hybrid-retrofuturism-pixel-voxel-remotion-gif_asset/PROMPTS.md) — retrofuturism × pixel_voxel × remotion · 2026-12-02
