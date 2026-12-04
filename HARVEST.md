@@ -63,3 +63,4 @@
 - **SINGLE** [Volume 061 — Slime Mold Growth Path Glyphs](harvest/volume-061-single-slime-molds-dingbat/PROMPTS.md) — slime_molds · 2026-12-01
 - **HYBRID** [Volume 062 — Export-Friendly Retrofuture Animated Machine Ornaments](harvest/volume-062-hybrid-retrofuturism-pixel-voxel-remotion-gif_asset/PROMPTS.md) — retrofuturism × pixel_voxel × remotion · 2026-12-02
 - **SINGLE** [Volume 063 — Experimental Signal Damage Animation Primitives](harvest/volume-063-single-damage-aesthetics-gif_asset/PROMPTS.md) — damage_aesthetics · 2026-12-03
+- **HYBRID** [Volume 064 — Non-Euclidean Xenotunnels: A Slime Mold Symbiosis](harvest/volume-064-hybrid-slime-molds-klein-fluid-sim-lv426-image_art/PROMPTS.md) — slime_molds × klein-fluid-sim × LV426 · 2026-12-04
