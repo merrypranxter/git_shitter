@@ -66,3 +66,4 @@
 - **HYBRID** [Volume 064 — Non-Euclidean Xenotunnels: A Slime Mold Symbiosis](harvest/volume-064-hybrid-slime-molds-klein-fluid-sim-lv426-image_art/PROMPTS.md) — slime_molds × klein-fluid-sim × LV426 · 2026-12-04
 - **SINGLE** [Volume 065 — Moire and Interference GIF Assets](harvest/volume-065-single-op-art-style-gif_asset/PROMPTS.md) — op_art_style · 2026-12-05
 - **HYBRID** [Volume 066 — Quasi-Diffusion Glyphs: Aperiodic Morphogenesis](harvest/volume-066-hybrid-quasicrystals-reaction-diffusion-dingbat/PROMPTS.md) — quasicrystals × reaction_diffusion · 2026-12-06
+- **SINGLE** [Volume 067 — Early Internet Animated GIF Assets](harvest/volume-067-single-early-internet-aesthetic-gif_asset/PROMPTS.md) — early_internet_aesthetic · 2026-12-07
