@@ -67,3 +67,4 @@
 - **SINGLE** [Volume 065 — Moire and Interference GIF Assets](harvest/volume-065-single-op-art-style-gif_asset/PROMPTS.md) — op_art_style · 2026-12-05
 - **HYBRID** [Volume 066 — Quasi-Diffusion Glyphs: Aperiodic Morphogenesis](harvest/volume-066-hybrid-quasicrystals-reaction-diffusion-dingbat/PROMPTS.md) — quasicrystals × reaction_diffusion · 2026-12-06
 - **SINGLE** [Volume 067 — Early Internet Animated GIF Assets](harvest/volume-067-single-early-internet-aesthetic-gif_asset/PROMPTS.md) — early_internet_aesthetic · 2026-12-07
+- **HYBRID** [Volume 068 — Moire-Bent Web GIF Parasites: Geometric Signal Breakdown](harvest/volume-068-hybrid-damage-aesthetics-op-art-style-early-internet-aesthetic-gif_asset/PROMPTS.md) — damage_aesthetics × op_art_style × early_internet_aesthetic · 2026-12-08
