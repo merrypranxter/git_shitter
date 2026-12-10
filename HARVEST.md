@@ -69,3 +69,4 @@
 - **SINGLE** [Volume 067 — Early Internet Animated GIF Assets](harvest/volume-067-single-early-internet-aesthetic-gif_asset/PROMPTS.md) — early_internet_aesthetic · 2026-12-07
 - **HYBRID** [Volume 068 — Moire-Bent Web GIF Parasites: Geometric Signal Breakdown](harvest/volume-068-hybrid-damage-aesthetics-op-art-style-early-internet-aesthetic-gif_asset/PROMPTS.md) — damage_aesthetics × op_art_style × early_internet_aesthetic · 2026-12-08
 - **SINGLE** [Volume 069 — ShaderForge 3: Mechanisms of Algorithmic Aesthetics](harvest/volume-069-single-shaderforge3-shader/PROMPTS.md) — shaderforge3 · 2026-12-09
+- **HYBRID** [Volume 070 — ShaderForge 3 x Dream Physics x Fractals: Implemented Impossible Motion](harvest/volume-070-hybrid-shaderforge3-dream-physics-fractals-shader/PROMPTS.md) — shaderforge3 × dream_physics × fractals · 2026-12-10
