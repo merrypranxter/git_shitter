@@ -1,0 +1,65 @@
+{
+  "title": "New Age Glam Fantasy: Maximalist Acidic Weird Imagery",
+  "items": [
+    {
+      "title": "Prismatic Crystal Temple Revelation",
+      "basis": "Metaphysical paperback art, glam sci-fantasy cinema, soft-focus fashion surrealism, prismatic pastel-neon maximalism, VHS/CRT analog decay.",
+      "prompt": "A lone figure, draped in iridescent satin, stands at the precipice of a vast, crystalline temple bathed in pastel neon light. Reflective black water mirrors a nebula-filled sky. Rainbow prism refractions shatter across the scene, overlaid with subtle VHS chroma bleed and CRT scanlines. The atmosphere evokes spiritual glamour and cosmic initiation. Composition: Wide shot, low angle.",
+      "why_weird": "Juxtaposes vast cosmic phenomena with intimate spiritual revelation, emphasizing analog decay as a form of mystical patina rather than degradation."
+    },
+    {
+      "title": "Satin-Veiled Oracle's Cosmic Mirror",
+      "basis": "1978–1986 fantasy visual language, diffusion bloom, prismatic pastels, analog film wear, cosmic feminine transcendence imagery.",
+      "prompt": "An oracle, face obscured by a shimmering veil of opalescent satin, gazes into a colossal, multifaceted crystal mirror. The mirror reflects a swirling vortex of pastel pinks and lavenders, tinged with cyan. Soft diffusion bloom and pearlescent highlights soften the edges, while faint print fade and color drift suggest a forgotten prophecy recorded on decaying tape.",
+      "why_weird": "The oracle's obscured face and the mirror as a conduit to a pastel void creates an enigmatic, cosmic femininity that feels both ancient and digitally corrupted."
+    },
+    {
+      "title": "Celestial Desert Initiation Ritual",
+      "basis": "Metaphysical paperback covers, glam sci-fantasy, soft diffusion glamour photography, pastel-neon glow systems, VHS/CRT artifacts.",
+      "prompt": "Figures in flowing, metallic robes perform an initiation ritual on a desert landscape under a sky of saturated pastel nebulae. Geometric crystal formations pulse with internal neon light. Lens haze and halation create a dreamlike softness, while the image exhibits VHS tape softness and mild color distortion, as if viewed through a degraded transmission.",
+      "why_weird": "Blends the starkness of a desert ritual with the ethereal glow of cosmic events and the specific imperfections of analog video, suggesting a forgotten, interdimensional ceremony."
+    },
+    {
+      "title": "Mirrored Void of Transcendent Glamour",
+      "basis": "Cosmic feminine transcendence, glam sci-fantasy cinema optics, prismatic pastel-neon maximalism, analog media wear.",
+      "prompt": "A figure of pure glamour, adorned with glittering jewelry and styled hair, floats in an infinite, mirrored void. The mirrors reflect a kaleidoscopic array of pastel and neon hues, creating infinite refractions. Pearlescent highlights and a soft glow emanate from the figure, with subtle chroma separation and scanlines adding a layer of analog decay.",
+      "why_weird": "The infinite, self-reflecting space, combined with a hyper-glamorous subject and analog artifacts, creates a disorienting yet alluring vision of self-contained, transcendent beauty."
+    },
+    {
+      "title": "Portal to a Satin Starfield",
+      "basis": "Metaphysical paperback art, glam sci-fantasy, prismatic pastels, VHS/CRT analog decay, celestial portals.",
+      "prompt": "A swirling portal, rendered with the soft diffusion bloom of a vintage lens, opens onto a starfield composed of shimmering satin textures in shades of peach and ice blue. Faint CRT scanlines and a gentle print fade suggest this vision is accessed through an ancient, degraded broadcast medium.",
+      "why_weird": "The tactile, almost fabric-like representation of a starfield, accessed through a glitchy portal, grounds the cosmic in the material and the imperfect."
+    },
+    {
+      "title": "Aura Weaver's Prismatic Loom",
+      "basis": "Spiritual glamour, soft diffusion glamour photography, prismatic pastel-neon maximalism, analog film wear, psychic symbolism.",
+      "prompt": "An ethereal being, identified as an 'Aura Weaver,' manipulates a loom constructed from light and crystal. Threads of prismatic pastel energy are spun into shimmering auras around celestial bodies. The scene is softened by halation and diffusion bloom, with noticeable VHS color drift and signal noise giving it a raw, analog feel.",
+      "why_weird": "Visualizes abstract spiritual concepts like aura weaving and psychic energy manipulation through the specific visual language of 80s sci-fi and analog video artifacts."
+    },
+    {
+      "title": "Holographic Initiation Chamber Decay",
+      "basis": "Glam sci-fantasy cinema, cosmic environments, analog media wear, diffusion bloom/halation.",
+      "prompt": "An initiation chamber, once pristine and holographic, now shows signs of analog decay. Geometric patterns flicker with CRT scanlines and color bleed. Soft diffusion bloom softens the harsh lines of the technology, while pearlescent highlights catch dust motes in the air. The palette is a mix of faded pastels and residual neon glow.",
+      "why_weird": "The decay of advanced holographic technology, rendered with the specific imperfections of old video formats, suggests a fallen, romanticized future."
+    },
+    {
+      "title": "Lunar Reflection with Chroma Separation",
+      "basis": "Metaphysical paperback art, soft diffusion, prismatic pastels, VHS/CRT artifacts.",
+      "prompt": "A serene, feminine face is reflected in a pool of liquid moonlight. The moon above is a soft, diffused orb, casting pearlescent highlights. The entire scene is rendered with a prominent prismatic pastel palette, and features significant VHS chroma separation, making the edges of the reflection and the moon appear to split into spectral colors.",
+      "why_weird": "Applies the visual glitch of chroma separation to a tranquil, mystical scene, creating a sense of beautiful, spectral instability."
+    },
+    {
+      "title": "Satin Nebula Goddess Portrait",
+      "basis": "Glamour language, cosmic feminine transcendence, prismatic pastel-neon maximalism, analog film wear.",
+      "prompt": "A portrait of a goddess whose form appears woven from satin and nebula dust. Her hair cascades in waves of pastel pink and cyan. The background is a soft-focus cosmic scene with diffusion bloom and halation. A subtle, vintage print fade and mild distortion suggest the image is a cherished, albeit degraded, artifact.",
+      "why_weird": "Treats a celestial being as a fashion model captured on aging film stock, merging divine essence with the limitations and aesthetic of retro analog photography."
+    },
+    {
+      "title": "Crystal Portal Bloom Over Reflective Water",
+      "basis": "Metaphysical imagery, diffusion bloom, prismatic pastels, analog wear, cosmic environments.",
+      "prompt": "A jagged crystal portal, glowing with internal pastel light, hovers above a perfectly still, reflective body of water. The portal exhibits strong diffusion bloom and pearlescent edges. The reflection captures a sky filled with soft-focus celestial phenomena. The entire image has a gentle VHS softness and occasional color drift, making the scene feel like a remembered vision.",
+      "why_weird": "The combination of hard crystal geometry with soft optical effects and analog artifacts creates a tangible yet dreamlike gateway, emphasizing the imperfect nature of mystical access."
+    }
+  ]
+}
