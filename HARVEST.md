@@ -73,3 +73,4 @@
 - **SINGLE** [Volume 071 — New Age Glam Fantasy: Maximalist Acidic Weird Imagery](harvest/volume-071-single-merry-style-image_art/PROMPTS.md) — merry-style · 2026-12-11
 - **HYBRID** [Volume 072 — Mathematical Grammar of Living Connectivity Dingbats](harvest/volume-072-hybrid-mathgasm-slime-molds-dingbat/PROMPTS.md) — Mathgasm × slime_molds · 2026-12-12
 - **SINGLE** [Volume 073 — Daddy Dingy Feature Briefs: Vector Glyphs, Keyboard Mapping, TTF Export](harvest/volume-073-single-daddydingy-feature/PROMPTS.md) — daddydingy · 2026-12-13
+- **HYBRID** [Volume 074 — Morphological Fashion Inventions: Cross-Cultural Synthesis](harvest/volume-074-hybrid-cultural-motifs-fashion-psychedelic-pop-style-image_art/PROMPTS.md) — cultural-motifs × fashion × psychedelic_pop_style · 2026-12-14
