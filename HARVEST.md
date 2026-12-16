@@ -75,3 +75,4 @@
 - **SINGLE** [Volume 073 — Daddy Dingy Feature Briefs: Vector Glyphs, Keyboard Mapping, TTF Export](harvest/volume-073-single-daddydingy-feature/PROMPTS.md) — daddydingy · 2026-12-13
 - **HYBRID** [Volume 074 — Morphological Fashion Inventions: Cross-Cultural Synthesis](harvest/volume-074-hybrid-cultural-motifs-fashion-psychedelic-pop-style-image_art/PROMPTS.md) — cultural-motifs × fashion × psychedelic_pop_style · 2026-12-14
 - **SINGLE** [Volume 075 — Inventive Garments and Maximalist Surfaces from Fashion History](harvest/volume-075-single-fashion-image_art/PROMPTS.md) — fashion · 2026-12-15
+- **HYBRID** [Volume 076 — Crossbreed Mechanism-Level Recombination: Browser-First Visual Typography](harvest/volume-076-hybrid-daddydingy-mathgasm-early-internet-aesthetic-feature/PROMPTS.md) — daddydingy × Mathgasm × early_internet_aesthetic · 2026-12-16
