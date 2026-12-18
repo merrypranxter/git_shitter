@@ -77,3 +77,4 @@
 - **SINGLE** [Volume 075 — Inventive Garments and Maximalist Surfaces from Fashion History](harvest/volume-075-single-fashion-image_art/PROMPTS.md) — fashion · 2026-12-15
 - **HYBRID** [Volume 076 — Crossbreed Mechanism-Level Recombination: Browser-First Visual Typography](harvest/volume-076-hybrid-daddydingy-mathgasm-early-internet-aesthetic-feature/PROMPTS.md) — daddydingy × Mathgasm × early_internet_aesthetic · 2026-12-16
 - **SINGLE** [Volume 077 — MathGasm Inspired Daddy Dingy Dingbat Sheets](harvest/volume-077-single-mathgasm-dingbat/PROMPTS.md) — Mathgasm · 2026-12-17
+- **HYBRID** [Volume 078 — Retrofuturist Pixel-Voxel Ornaments](harvest/volume-078-hybrid-retrofuturism-pixel-voxel-remotion-gif_asset/PROMPTS.md) — retrofuturism × pixel_voxel × remotion · 2026-12-18
