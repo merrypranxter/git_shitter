@@ -79,3 +79,4 @@
 - **SINGLE** [Volume 077 — MathGasm Inspired Daddy Dingy Dingbat Sheets](harvest/volume-077-single-mathgasm-dingbat/PROMPTS.md) — Mathgasm · 2026-12-17
 - **HYBRID** [Volume 078 — Retrofuturist Pixel-Voxel Ornaments](harvest/volume-078-hybrid-retrofuturism-pixel-voxel-remotion-gif_asset/PROMPTS.md) — retrofuturism × pixel_voxel × remotion · 2026-12-18
 - **SINGLE** [Volume 079 — Fractal Boundary Iterations and Scale Tricks for Dingbat Glyphs](harvest/volume-079-single-fractals-dingbat/PROMPTS.md) — fractals · 2026-12-19
+- **HYBRID** [Volume 080 — Xenotunnels of the Non-Orientable Plasmodium](harvest/volume-080-hybrid-slime-molds-klein-fluid-sim-lv426-image_art/PROMPTS.md) — slime_molds × klein-fluid-sim × LV426 · 2026-12-20
