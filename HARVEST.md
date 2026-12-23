@@ -82,3 +82,4 @@
 - **HYBRID** [Volume 080 — Xenotunnels of the Non-Orientable Plasmodium](harvest/volume-080-hybrid-slime-molds-klein-fluid-sim-lv426-image_art/PROMPTS.md) — slime_molds × klein-fluid-sim × LV426 · 2026-12-20
 - **SINGLE** [Volume 081 — Reaction-Diffusion Cut-Paper Glyphs](harvest/volume-081-single-reaction-diffusion-dingbat/PROMPTS.md) — reaction_diffusion · 2026-12-21
 - **HYBRID** [Volume 082 — Aperiodic Morphogenesis: Quasicrystal Scaffolds Meet Reaction-Diffusion Dynamics](harvest/volume-082-hybrid-quasicrystals-reaction-diffusion-dingbat/PROMPTS.md) — quasicrystals × reaction_diffusion · 2026-12-22
+- **SINGLE** [Volume 083 — Quasicrystal Dingbat Contact Sheets](harvest/volume-083-single-quasicrystals-dingbat/PROMPTS.md) — quasicrystals · 2026-12-23
