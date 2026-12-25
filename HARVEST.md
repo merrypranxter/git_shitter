@@ -84,3 +84,4 @@
 - **HYBRID** [Volume 082 — Aperiodic Morphogenesis: Quasicrystal Scaffolds Meet Reaction-Diffusion Dynamics](harvest/volume-082-hybrid-quasicrystals-reaction-diffusion-dingbat/PROMPTS.md) — quasicrystals × reaction_diffusion · 2026-12-22
 - **SINGLE** [Volume 083 — Quasicrystal Dingbat Contact Sheets](harvest/volume-083-single-quasicrystals-dingbat/PROMPTS.md) — quasicrystals · 2026-12-23
 - **HYBRID** [Volume 084 — Moiré-Bent Web GIF Parasites: Geometric Signal Breakdown](harvest/volume-084-hybrid-damage-aesthetics-op-art-style-early-internet-aesthetic-gif_asset/PROMPTS.md) — damage_aesthetics × op_art_style × early_internet_aesthetic · 2026-12-24
+- **SINGLE** [Volume 085 — Daddy Dingy Slime Mold Growth Glyphs](harvest/volume-085-single-slime-molds-dingbat/PROMPTS.md) — slime_molds · 2026-12-25
