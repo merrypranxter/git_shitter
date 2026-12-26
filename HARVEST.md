@@ -85,3 +85,4 @@
 - **SINGLE** [Volume 083 — Quasicrystal Dingbat Contact Sheets](harvest/volume-083-single-quasicrystals-dingbat/PROMPTS.md) — quasicrystals · 2026-12-23
 - **HYBRID** [Volume 084 — Moiré-Bent Web GIF Parasites: Geometric Signal Breakdown](harvest/volume-084-hybrid-damage-aesthetics-op-art-style-early-internet-aesthetic-gif_asset/PROMPTS.md) — damage_aesthetics × op_art_style × early_internet_aesthetic · 2026-12-24
 - **SINGLE** [Volume 085 — Daddy Dingy Slime Mold Growth Glyphs](harvest/volume-085-single-slime-molds-dingbat/PROMPTS.md) — slime_molds · 2026-12-25
+- **HYBRID** [Volume 086 — Dream Weaver's Fractal Loom](harvest/volume-086-hybrid-shaderforge3-dream-physics-fractals-shader/PROMPTS.md) — shaderforge3 × dream_physics × fractals · 2026-12-26
