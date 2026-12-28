@@ -87,3 +87,4 @@
 - **SINGLE** [Volume 085 — Daddy Dingy Slime Mold Growth Glyphs](harvest/volume-085-single-slime-molds-dingbat/PROMPTS.md) — slime_molds · 2026-12-25
 - **HYBRID** [Volume 086 — Dream Weaver's Fractal Loom](harvest/volume-086-hybrid-shaderforge3-dream-physics-fractals-shader/PROMPTS.md) — shaderforge3 × dream_physics × fractals · 2026-12-26
 - **SINGLE** [Volume 087 — Experimental Signal Damage Assets](harvest/volume-087-single-damage-aesthetics-gif_asset/PROMPTS.md) — damage_aesthetics · 2026-12-27
+- **HYBRID** [Volume 088 — Black and White Glyphs: A Mathematical Grammar of Living Connectivity](harvest/volume-088-hybrid-mathgasm-slime-molds-dingbat/PROMPTS.md) — Mathgasm × slime_molds · 2026-12-28
