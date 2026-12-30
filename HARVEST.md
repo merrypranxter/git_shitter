@@ -89,3 +89,4 @@
 - **SINGLE** [Volume 087 — Experimental Signal Damage Assets](harvest/volume-087-single-damage-aesthetics-gif_asset/PROMPTS.md) — damage_aesthetics · 2026-12-27
 - **HYBRID** [Volume 088 — Black and White Glyphs: A Mathematical Grammar of Living Connectivity](harvest/volume-088-hybrid-mathgasm-slime-molds-dingbat/PROMPTS.md) — Mathgasm × slime_molds · 2026-12-28
 - **SINGLE** [Volume 089 — Moiré, Optical Oscillation, and Interference: GIF Assets](harvest/volume-089-single-op-art-style-gif_asset/PROMPTS.md) — op_art_style · 2026-12-29
+- **HYBRID** [Volume 090 — Crossbreed Mechanism-Level Recombination](harvest/volume-090-hybrid-cultural-motifs-fashion-psychedelic-pop-style-image_art/PROMPTS.md) — cultural-motifs × fashion × psychedelic_pop_style · 2026-12-30
