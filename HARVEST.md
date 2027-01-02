@@ -92,3 +92,4 @@
 - **HYBRID** [Volume 090 — Crossbreed Mechanism-Level Recombination](harvest/volume-090-hybrid-cultural-motifs-fashion-psychedelic-pop-style-image_art/PROMPTS.md) — cultural-motifs × fashion × psychedelic_pop_style · 2026-12-30
 - **SINGLE** [Volume 091 — Early Internet Decorations: GIF Asset Prompts](harvest/volume-091-single-early-internet-aesthetic-gif_asset/PROMPTS.md) — early_internet_aesthetic · 2026-12-31
 - **HYBRID** [Volume 092 — Hyper-Kinetic Dingbat Assemblages](harvest/volume-092-hybrid-daddydingy-mathgasm-early-internet-aesthetic-feature/PROMPTS.md) — daddydingy × Mathgasm × early_internet_aesthetic · 2027-01-01
+- **SINGLE** [Volume 093 — ShaderForge 3: Novel Real-Time Image Processing Mechanisms](harvest/volume-093-single-shaderforge3-shader/PROMPTS.md) — shaderforge3 · 2027-01-02
